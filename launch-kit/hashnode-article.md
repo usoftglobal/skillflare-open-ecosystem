@@ -68,4 +68,4 @@ cd mcp-servers && npm install && npm test && npm run test:live
 cd ../bestpricechart-extension && npm install && npm test
 ```
 
-Explore the source code, `smithery.yaml` configs, and MIT license at `https://github.com/<GITHUB_ORG>/skillflare-open-ecosystem`.
+Explore the source code, `smithery.yaml` configs, and MIT license at `https://github.com/usoftglobal/skillflare-open-ecosystem`.

@@ -11,7 +11,7 @@ When you ask an AI coding assistant *"What is the cheapest 4 vCPU / 8 GB RAM ser
 1. **Stale or hallucinated numbers** — training weights don't reflect current cloud rate cards, regional egress pricing, or live secondhand market bands.
 2. **Missing domain traps** — a $39 Meta Quest 3 listing is almost certainly an empty retail box or carrying case, and a cloud VM that looks cheap on hourly compute can explode to $680+/month once outbound bandwidth egress is billed.
 
-To solve this cleanly for Claude Desktop, Cursor, VS Code, and Windsurf, we open-sourced three MIT-licensed TypeScript MCP servers in a single monorepo: [`skillflare-open-ecosystem`](https://github.com/<GITHUB_ORG>/skillflare-open-ecosystem).
+To solve this cleanly for Claude Desktop, Cursor, VS Code, and Windsurf, we open-sourced three MIT-licensed TypeScript MCP servers in a single monorepo: [`skillflare-open-ecosystem`](https://github.com/usoftglobal/skillflare-open-ecosystem).
 
 ## What Each MCP Server Does
 
@@ -71,4 +71,4 @@ Add any of the three servers to Claude Desktop or Cursor:
 }
 ```
 
-We also bundled a free, zero-tracking Manifest V3 Chrome/Edge extension for BestPriceChart in the same repository. Full MIT source code: [skillflare-open-ecosystem](https://github.com/<GITHUB_ORG>/skillflare-open-ecosystem).
+We also bundled a free, zero-tracking Manifest V3 Chrome/Edge extension for BestPriceChart in the same repository. Full MIT source code: [skillflare-open-ecosystem](https://github.com/usoftglobal/skillflare-open-ecosystem).

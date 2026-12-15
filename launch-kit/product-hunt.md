@@ -1,6 +1,6 @@
 # Product Hunt Launch Template
 
-> Replace `<GITHUB_ORG>` and `<CHROME_WEB_STORE_URL>` after publishing.
+> Replace `usoftglobal` and `<CHROME_WEB_STORE_URL>` after publishing.
 
 ## Product Name
 BestPriceChart Extension & Open Pricing MCP Suite
@@ -40,6 +40,6 @@ Everything is MIT-licensed, tested with automated unit + live smoke tests, and r
 - [ ] Screenshot 2: Chrome extension Trap Warning drawer flagging an empty-box / battery-only listing
 - [ ] Screenshot 3: Claude Desktop / Cursor calling `estimate_monthly_cloud_bill` with live 5 TB egress breakdown
 - [ ] Screenshot 4: Claude Desktop / Cursor calling `search_fair_price` and `compare_game_topup_rates`
-- [ ] Public GitHub repo live at `https://github.com/<GITHUB_ORG>/skillflare-open-ecosystem`
+- [ ] Public GitHub repo live at `https://github.com/usoftglobal/skillflare-open-ecosystem`
 - [ ] All 3 npm packages published and verified with `npx -y`
 - [ ] Chrome Web Store listing approved

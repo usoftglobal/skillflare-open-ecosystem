@@ -1,6 +1,6 @@
 # Show HN Submission Template
 
-> Replace `<GITHUB_ORG>` with the published GitHub URL before posting. Keep tone understated, direct, and technical (HN penalizes promotional language).
+> Replace `usoftglobal` with the published GitHub URL before posting. Keep tone understated, direct, and technical (HN penalizes promotional language).
 
 ## Title (<= 80 chars)
 `Show HN: Three MIT MCP servers + MV3 extension for real hardware/cloud pricing`
@@ -8,7 +8,7 @@
 *(Alternative narrower title if launching MCP servers first: `Show HN: MIT MCP servers for live cloud egress, fair used prices, and top-up fees`)*
 
 ## URL
-`https://github.com/<GITHUB_ORG>/skillflare-open-ecosystem`
+`https://github.com/usoftglobal/skillflare-open-ecosystem`
 
 ## First Comment (Maker Technical Notes)
 
