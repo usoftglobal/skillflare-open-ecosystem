@@ -6,6 +6,14 @@ Open-source MIT tools, Model Context Protocol (MCP) servers, and browser utiliti
 
 Every tool consumes **100% live public data** (zero synthetic prices or fabricated estimates) and always cites canonical source URLs.
 
+## Glama MCP Registry
+
+<a href="https://glama.ai/mcp/servers/usoftglobal/skillflare-open-ecosystem">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/usoftglobal/skillflare-open-ecosystem/badge" alt="BestPriceChart, CloudBillChart & TopUpChart MCP Servers" />
+</a>
+
+Browse the servers' tools, check quality scores, and test them online using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP Server Listing](https://glama.ai/mcp/servers/usoftglobal/skillflare-open-ecosystem).
+
 ## Projects
 
 ### 1. Open-Source MCP Servers (`mcp-servers/`)
