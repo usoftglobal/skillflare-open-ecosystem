@@ -1,5 +1,7 @@
 # `aipricechart-mcp`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-usoftglobal-skillflare-open-ecosystem-d61eabb8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-usoftglobal-skillflare-open-ecosystem-d61eabb8)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Official open-source Model Context Protocol (MCP) server for **[AIPriceChart](https://aipricechart.com)** — comparing live LLM API token rates (Direct APIs, AWS Bedrock, Google Vertex AI, Azure AI Foundry, OpenRouter +5.5% top-up fee), AI video/image/audio model prices, and flat-rate AI coding subscription break-even thresholds.
