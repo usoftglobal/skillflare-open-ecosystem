@@ -15,7 +15,7 @@ To solve this cleanly for Claude Desktop, Cursor, VS Code, and Windsurf, we open
 
 ## What Each MCP Server Does
 
-### 1. `@cloudbillchart/mcp-server` (Cloud VPS & Egress FinOps)
+### 1. `cloudbillchart-mcp` (Cloud VPS & Egress FinOps)
 Reads live JSON from [`cloudbillchart.com/api/plans`](https://cloudbillchart.com/api/plans) (595 SKUs across 18 providers and 16 regions, including 313 SKUs synced directly from live AWS, Azure, Vultr, Linode, and Oracle Cloud APIs).
 
 - **`compare_cloud_vps`**: Filters and ranks SKUs by vCPU, RAM, disk, region, CPU architecture (`x86` / `arm64`), OS, billing term (`on-demand` / `1yr` / `3yr`), IPv4, and outbound egress TB.
@@ -27,7 +27,7 @@ For a real 4 vCPU / 8 GB RAM / 80 GB disk / 5 TB egress workload in `us-east` (s
 - **Contabo `VPS-20`**: `$10.45/mo` (`$0` egress)
 - **Google Cloud**: `$683.88/mo` (driven primarily by outbound egress overage)
 
-### 2. `@bestpricechart/mcp-server` (Fair Price Bands & Accessory-Trap Detection)
+### 2. `bestpricechart-mcp` (Fair Price Bands & Accessory-Trap Detection)
 Reads live JSON from [`bestpricechart.com/api/search-index`](https://bestpricechart.com/api/search-index) (798 product markets) and `/api/market-offers`.
 
 - **`search_fair_price`**: Returns interquartile USD fair bands (`fairLow`, `median`, `fairHigh`), complete-unit sample counts, trap counts, and optional verified listings.
@@ -36,7 +36,7 @@ Reads live JSON from [`bestpricechart.com/api/search-index`](https://bestpricech
 
 Crucial design rule: **we never fabricate a price band**. If a market has fewer than 10 complete main-unit listings (`sampleSufficient: false`), the tool explicitly returns `fairBandUsd: null` and explains why.
 
-### 3. `@topupchart/mcp-server` (Post-Fee Game Top-Up & Gift Card Rates)
+### 3. `topupchart-mcp` (Post-Fee Game Top-Up & Gift Card Rates)
 Extracts live pack prices, payment gateway fee schedules (Card, PayPal, Apple Pay, Razer Gold), and 12-currency FX rates directly from [`topupchart.com`](https://topupchart.com/) (45 games/gift cards, 9 platforms, strictly UID-only or official digital codes).
 
 - **`compare_game_topup_rates`**: Computes true out-of-pocket USD and local-currency totals after checkout fees (for example, Genshin Impact `6,480 + 1,600` Genesis Crystals: `$99.99` Official Store vs `$85.88` on LootBar after card fee, saving `$14.11`).
@@ -45,7 +45,7 @@ Extracts live pack prices, payment gateway fee schedules (Card, PayPal, Apple Pa
 ## Engineering Details Worth Sharing
 
 1. **Modern `registerTool` + Read-Only Annotations**: Using `@modelcontextprotocol/sdk` v1.32+, every tool registers explicit Zod schemas and `{ readOnlyHint: true, destructiveHint: false, idempotentHint: true }` annotations so clients can trust read-only lookups cleanly.
-2. **Dual Transport (`stdio` + Streamable HTTP)**: Each package runs over `stdio` by default for `npx -y @cloudbillchart/mcp-server`, and switches to stateless `StreamableHTTPServerTransport` via `--transport=http --port=3001` (with `GET /health`) for remote hosting.
+2. **Dual Transport (`stdio` + Streamable HTTP)**: Each package runs over `stdio` by default for `npx -y cloudbillchart-mcp`, and switches to stateless `StreamableHTTPServerTransport` via `--transport=http --port=3001` (with `GET /health`) for remote hosting.
 3. **In-Memory Protocol Testing**: Every server ships with offline deterministic unit tests AND live smoke tests using `InMemoryTransport.createLinkedPair()` and the official MCP `Client` class — verifying the full JSON-RPC `listTools` + `callTool` handshake against live production endpoints.
 
 ## Try It Locally (No API Key Required)
@@ -57,15 +57,15 @@ Add any of the three servers to Claude Desktop or Cursor:
   "mcpServers": {
     "bestpricechart": {
       "command": "npx",
-      "args": ["-y", "@bestpricechart/mcp-server"]
+      "args": ["-y", "bestpricechart-mcp"]
     },
     "cloudbillchart": {
       "command": "npx",
-      "args": ["-y", "@cloudbillchart/mcp-server"]
+      "args": ["-y", "cloudbillchart-mcp"]
     },
     "topupchart": {
       "command": "npx",
-      "args": ["-y", "@topupchart/mcp-server"]
+      "args": ["-y", "topupchart-mcp"]
     }
   }
 }

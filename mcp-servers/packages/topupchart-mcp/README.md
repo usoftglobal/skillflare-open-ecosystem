@@ -1,4 +1,4 @@
-# `@topupchart/mcp-server`
+# `topupchart-mcp`
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -18,13 +18,13 @@ Official open-source Model Context Protocol (MCP) server for **[TopUpChart](http
 ### Run with `npx` (stdio, default)
 
 ```bash
-npx -y @topupchart/mcp-server
+npx -y topupchart-mcp
 ```
 
 ### Run over Streamable HTTP
 
 ```bash
-npx -y @topupchart/mcp-server --transport=http --port=3002
+npx -y topupchart-mcp --transport=http --port=3002
 # MCP endpoint: http://127.0.0.1:3002/mcp
 # Health check: http://127.0.0.1:3002/health
 ```
@@ -38,7 +38,7 @@ npx -y @topupchart/mcp-server --transport=http --port=3002
   "mcpServers": {
     "topupchart": {
       "command": "npx",
-      "args": ["-y", "@topupchart/mcp-server"]
+      "args": ["-y", "topupchart-mcp"]
     }
   }
 }
@@ -51,7 +51,7 @@ npx -y @topupchart/mcp-server --transport=http --port=3002
   "mcpServers": {
     "topupchart": {
       "command": "npx",
-      "args": ["-y", "@topupchart/mcp-server"]
+      "args": ["-y", "topupchart-mcp"]
     }
   }
 }
@@ -65,7 +65,7 @@ npx -y @topupchart/mcp-server --transport=http --port=3002
     "topupchart": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@topupchart/mcp-server"]
+      "args": ["-y", "topupchart-mcp"]
     }
   }
 }

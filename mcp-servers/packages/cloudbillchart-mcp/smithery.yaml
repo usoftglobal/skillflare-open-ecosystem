@@ -16,7 +16,7 @@ startCommand:
   commandFunction: |-
     (config) => ({
       command: "npx",
-      args: ["-y", "@cloudbillchart/mcp-server"],
+      args: ["-y", "cloudbillchart-mcp"],
       env: {
         ...(config.baseUrl ? { CLOUDBILLCHART_BASE_URL: config.baseUrl } : {}),
         ...(config.cacheTtlSeconds ? { CLOUDBILLCHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})

@@ -16,7 +16,7 @@ startCommand:
   commandFunction: |-
     (config) => ({
       command: "npx",
-      args: ["-y", "@topupchart/mcp-server"],
+      args: ["-y", "topupchart-mcp"],
       env: {
         ...(config.baseUrl ? { TOPUPCHART_BASE_URL: config.baseUrl } : {}),
         ...(config.cacheTtlSeconds ? { TOPUPCHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})

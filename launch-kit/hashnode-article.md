@@ -18,7 +18,7 @@ We open-sourced **`skillflare-open-ecosystem`** (MIT) to give both AI agents and
 
 The repository contains two standalone workspaces:
 
-1. **`mcp-servers/`** — Three publish-ready TypeScript MCP packages (`@bestpricechart/mcp-server`, `@cloudbillchart/mcp-server`, `@topupchart/mcp-server`) using `@modelcontextprotocol/sdk`.
+1. **`mcp-servers/`** — Three publish-ready TypeScript MCP packages (`bestpricechart-mcp`, `cloudbillchart-mcp`, `topupchart-mcp`) using `@modelcontextprotocol/sdk`.
 2. **`bestpricechart-extension/`** — A lightweight Manifest V3 Chrome/Edge extension that runs on eBay and Amazon product pages.
 
 ### Non-Negotiable Ground-Truth Rules
@@ -36,7 +36,7 @@ Across all four tools we enforced three strict engineering invariants:
 
 ## Highlight 1: Real Cloud Egress Modeling via MCP
 
-Using `estimate_monthly_cloud_bill` from `@cloudbillchart/mcp-server` on a `4 vCPU / 8 GB RAM / 80 GB disk / 5 TB egress` workload in `us-east` (snapshot `2026-12-15`):
+Using `estimate_monthly_cloud_bill` from `cloudbillchart-mcp` on a `4 vCPU / 8 GB RAM / 80 GB disk / 5 TB egress` workload in `us-east` (snapshot `2026-12-15`):
 
 | Provider | Matched SKU | Monthly Total (USD) | Egress Component |
 | :--- | :--- | ---: | ---: |
@@ -45,7 +45,7 @@ Using `estimate_monthly_cloud_bill` from `@cloudbillchart/mcp-server` on a `4 vC
 | Contabo | `VPS-20` | $10.45 | $0.00 |
 | Google Cloud | Matching 4 vCPU / 8 GB | $683.88 | Dominated by outbound egress |
 
-Because the MCP server supports both `stdio` and stateless `StreamableHTTPServerTransport` (`--transport=http`), teams can run it locally via `npx -y @cloudbillchart/mcp-server` or host it internally for FinOps workflows.
+Because the MCP server supports both `stdio` and stateless `StreamableHTTPServerTransport` (`--transport=http`), teams can run it locally via `npx -y cloudbillchart-mcp` or host it internally for FinOps workflows.
 
 ## Highlight 2: Privacy-First Manifest V3 Extension with Shadow DOM
 

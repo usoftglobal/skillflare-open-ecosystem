@@ -1,7 +1,7 @@
 {
-  "name": "@bestpricechart/mcp-server",
+  "name": "bestpricechart-mcp",
   "version": "1.0.0",
-  "description": "Official MIT-licensed MCP server for BestPriceChart — live USD fair product price bands, accessory/parts-only trap detection, and category price benchmarks.",
+  "description": "Official MIT-licensed MCP server for BestPriceChart \u2014 live USD fair product price bands, accessory/parts-only trap detection, and category price benchmarks.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
@@ -30,11 +30,11 @@
   "homepage": "https://bestpricechart.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/skillflare/skillflare-open-ecosystem.git",
+    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem.git",
     "directory": "mcp-servers/packages/bestpricechart-mcp"
   },
   "bugs": {
-    "url": "https://github.com/skillflare/skillflare-open-ecosystem/issues"
+    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem/issues"
   },
   "publishConfig": {
     "access": "public"

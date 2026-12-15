@@ -14,9 +14,9 @@ TypeScript MCP servers built with the official `@modelcontextprotocol/sdk`, supp
 
 | Package | Live Data Source | MCP Tools |
 | :--- | :--- | :--- |
-| [`@bestpricechart/mcp-server`](./mcp-servers/packages/bestpricechart-mcp) | `bestpricechart.com/api/search-index` & `/api/market-offers` (798 markets) | `search_fair_price`, `check_listing_trap`, `get_category_price_band` |
-| [`@cloudbillchart/mcp-server`](./mcp-servers/packages/cloudbillchart-mcp) | `cloudbillchart.com/api/plans` (595 SKUs, 18 providers, 16 regions) | `compare_cloud_vps`, `estimate_monthly_cloud_bill` |
-| [`@topupchart/mcp-server`](./mcp-servers/packages/topupchart-mcp) | `topupchart.com` live catalog & FX rates (45 games, 9 platforms) | `compare_game_topup_rates`, `find_cheapest_topup_region` |
+| [`bestpricechart-mcp`](./mcp-servers/packages/bestpricechart-mcp) | `bestpricechart.com/api/search-index` & `/api/market-offers` (798 markets) | `search_fair_price`, `check_listing_trap`, `get_category_price_band` |
+| [`cloudbillchart-mcp`](./mcp-servers/packages/cloudbillchart-mcp) | `cloudbillchart.com/api/plans` (595 SKUs, 18 providers, 16 regions) | `compare_cloud_vps`, `estimate_monthly_cloud_bill` |
+| [`topupchart-mcp`](./mcp-servers/packages/topupchart-mcp) | `topupchart.com` live catalog & FX rates (45 games, 9 platforms) | `compare_game_topup_rates`, `find_cheapest_topup_region` |
 
 ### 2. BestPriceChart Chrome & Edge Extension (`bestpricechart-extension/`)
 

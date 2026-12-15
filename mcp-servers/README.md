@@ -6,11 +6,11 @@ Three standalone, MIT-licensed Model Context Protocol (MCP) servers providing AI
 
 ## Packages
 
-1. **[`@bestpricechart/mcp-server`](./packages/bestpricechart-mcp)** (`bestpricechart-mcp`)
+1. **[`bestpricechart-mcp`](./packages/bestpricechart-mcp)** (`bestpricechart-mcp`)
    - Live USD fair price bands (interquartile Q1–Q3 & median), accessory/parts-only listing trap checks, and sector price benchmarks from `https://bestpricechart.com`.
-2. **[`@cloudbillchart/mcp-server`](./packages/cloudbillchart-mcp)** (`cloudbillchart-mcp`)
+2. **[`cloudbillchart-mcp`](./packages/cloudbillchart-mcp)** (`cloudbillchart-mcp`)
    - Live cloud server, VPS, bare-metal, and outbound bandwidth egress bill modeling across 18 providers & 16 regions from `https://cloudbillchart.com`.
-3. **[`@topupchart/mcp-server`](./packages/topupchart-mcp)** (`topupchart-mcp`)
+3. **[`topupchart-mcp`](./packages/topupchart-mcp)** (`topupchart-mcp`)
    - Live post-fee game top-up and gift card rate comparisons across UID-only platforms and supported regions from `https://topupchart.com`.
 
 ## Architecture Principles

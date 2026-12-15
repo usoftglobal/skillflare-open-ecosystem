@@ -1,4 +1,4 @@
-# `@bestpricechart/mcp-server`
+# `bestpricechart-mcp`
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -19,13 +19,13 @@ Official open-source Model Context Protocol (MCP) server for **[BestPriceChart](
 ### Run with `npx` (stdio, default)
 
 ```bash
-npx -y @bestpricechart/mcp-server
+npx -y bestpricechart-mcp
 ```
 
 ### Run over Streamable HTTP
 
 ```bash
-npx -y @bestpricechart/mcp-server --transport=http --port=3000
+npx -y bestpricechart-mcp --transport=http --port=3000
 # MCP endpoint: http://127.0.0.1:3000/mcp
 # Health check: http://127.0.0.1:3000/health
 ```
@@ -39,7 +39,7 @@ npx -y @bestpricechart/mcp-server --transport=http --port=3000
   "mcpServers": {
     "bestpricechart": {
       "command": "npx",
-      "args": ["-y", "@bestpricechart/mcp-server"]
+      "args": ["-y", "bestpricechart-mcp"]
     }
   }
 }
@@ -52,7 +52,7 @@ npx -y @bestpricechart/mcp-server --transport=http --port=3000
   "mcpServers": {
     "bestpricechart": {
       "command": "npx",
-      "args": ["-y", "@bestpricechart/mcp-server"]
+      "args": ["-y", "bestpricechart-mcp"]
     }
   }
 }
@@ -66,7 +66,7 @@ npx -y @bestpricechart/mcp-server --transport=http --port=3000
     "bestpricechart": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@bestpricechart/mcp-server"]
+      "args": ["-y", "bestpricechart-mcp"]
     }
   }
 }

@@ -16,7 +16,7 @@ startCommand:
   commandFunction: |-
     (config) => ({
       command: "npx",
-      args: ["-y", "@bestpricechart/mcp-server"],
+      args: ["-y", "bestpricechart-mcp"],
       env: {
         ...(config.baseUrl ? { BESTPRICECHART_BASE_URL: config.baseUrl } : {}),
         ...(config.cacheTtlSeconds ? { BESTPRICECHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})

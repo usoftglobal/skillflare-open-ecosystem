@@ -1,7 +1,7 @@
 {
-  "name": "@topupchart/mcp-server",
+  "name": "topupchart-mcp",
   "version": "1.0.0",
-  "description": "Official MIT-licensed MCP server for TopUpChart — live UID-only game top-up and digital gift card post-fee rate comparison across platforms and supported regions.",
+  "description": "Official MIT-licensed MCP server for TopUpChart \u2014 live UID-only game top-up and digital gift card post-fee rate comparison across platforms and supported regions.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
@@ -29,11 +29,11 @@
   "homepage": "https://topupchart.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/skillflare/skillflare-open-ecosystem.git",
+    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem.git",
     "directory": "mcp-servers/packages/topupchart-mcp"
   },
   "bugs": {
-    "url": "https://github.com/skillflare/skillflare-open-ecosystem/issues"
+    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem/issues"
   },
   "publishConfig": {
     "access": "public"

@@ -1,4 +1,4 @@
-# `@cloudbillchart/mcp-server`
+# `cloudbillchart-mcp`
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -18,13 +18,13 @@ Official open-source Model Context Protocol (MCP) server for **[CloudBillChart](
 ### Run with `npx` (stdio, default)
 
 ```bash
-npx -y @cloudbillchart/mcp-server
+npx -y cloudbillchart-mcp
 ```
 
 ### Run over Streamable HTTP
 
 ```bash
-npx -y @cloudbillchart/mcp-server --transport=http --port=3001
+npx -y cloudbillchart-mcp --transport=http --port=3001
 # MCP endpoint: http://127.0.0.1:3001/mcp
 # Health check: http://127.0.0.1:3001/health
 ```
@@ -38,7 +38,7 @@ npx -y @cloudbillchart/mcp-server --transport=http --port=3001
   "mcpServers": {
     "cloudbillchart": {
       "command": "npx",
-      "args": ["-y", "@cloudbillchart/mcp-server"]
+      "args": ["-y", "cloudbillchart-mcp"]
     }
   }
 }
@@ -51,7 +51,7 @@ npx -y @cloudbillchart/mcp-server --transport=http --port=3001
   "mcpServers": {
     "cloudbillchart": {
       "command": "npx",
-      "args": ["-y", "@cloudbillchart/mcp-server"]
+      "args": ["-y", "cloudbillchart-mcp"]
     }
   }
 }
@@ -65,7 +65,7 @@ npx -y @cloudbillchart/mcp-server --transport=http --port=3001
     "cloudbillchart": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@cloudbillchart/mcp-server"]
+      "args": ["-y", "cloudbillchart-mcp"]
     }
   }
 }

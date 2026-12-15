@@ -28,9 +28,9 @@ We built and open-sourced (MIT) two complementary tools for people (and AI agent
    - Zero tracking, zero telemetry, zero login required.
 
 2. **Three MIT MCP Servers for Claude Desktop, Cursor & VS Code (`npx`)**
-   - `@bestpricechart/mcp-server`: `search_fair_price`, `check_listing_trap`, `get_category_price_band`
-   - `@cloudbillchart/mcp-server`: `compare_cloud_vps`, `estimate_monthly_cloud_bill` (595 SKUs across 18 providers & 16 regions including outbound bandwidth egress)
-   - `@topupchart/mcp-server`: `compare_game_topup_rates`, `find_cheapest_topup_region` (45 games/gift cards, post-fee checkout math across UID-only platforms)
+   - `bestpricechart-mcp`: `search_fair_price`, `check_listing_trap`, `get_category_price_band`
+   - `cloudbillchart-mcp`: `compare_cloud_vps`, `estimate_monthly_cloud_bill` (595 SKUs across 18 providers & 16 regions including outbound bandwidth egress)
+   - `topupchart-mcp`: `compare_game_topup_rates`, `find_cheapest_topup_region` (45 games/gift cards, post-fee checkout math across UID-only platforms)
 
 Everything is MIT-licensed, tested with automated unit + live smoke tests, and requires no API keys. We'd love your feedback on which marketplaces, cloud regions, or MCP tools you'd like supported next!
 
