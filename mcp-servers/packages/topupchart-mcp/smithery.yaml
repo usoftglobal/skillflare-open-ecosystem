@@ -1,0 +1,24 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        title: TopUpChart Base URL
+        description: Optional custom TopUpChart base URL (defaults to https://topupchart.com).
+        default: https://topupchart.com
+      cacheTtlSeconds:
+        type: number
+        title: Cache TTL (seconds)
+        description: In-memory live catalog cache TTL in seconds (default 300).
+        default: 300
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@topupchart/mcp-server"],
+      env: {
+        ...(config.baseUrl ? { TOPUPCHART_BASE_URL: config.baseUrl } : {}),
+        ...(config.cacheTtlSeconds ? { TOPUPCHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})
+      }
+    })

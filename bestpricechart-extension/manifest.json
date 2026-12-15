@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "BestPriceChart — Fair Price Band & Trap Checker",
+  "short_name": "BestPriceChart",
+  "version": "1.0.0",
+  "description": "See real USD fair-price bands and accessory/parts-only trap warnings on eBay and Amazon product pages. Zero tracking.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "BestPriceChart Fair Price Checker",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://bestpricechart.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.ebay.com/itm/*",
+        "https://ebay.com/itm/*",
+        "https://www.amazon.com/dp/*",
+        "https://www.amazon.com/*/dp/*",
+        "https://www.amazon.com/gp/product/*",
+        "https://amazon.com/dp/*",
+        "https://amazon.com/*/dp/*",
+        "https://amazon.com/gp/product/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

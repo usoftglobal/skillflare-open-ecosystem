@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.test-dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+.env
+.env.local
+bestpricechart-extension/release/*.zip

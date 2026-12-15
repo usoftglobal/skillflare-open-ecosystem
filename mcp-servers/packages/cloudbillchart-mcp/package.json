@@ -1,0 +1,58 @@
+{
+  "name": "@cloudbillchart/mcp-server",
+  "version": "1.0.0",
+  "description": "Official MIT-licensed MCP server for CloudBillChart — live cloud server, VPS, and outbound bandwidth egress pricing comparison across 18 providers and 16 regions.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "cloudbillchart-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "cloudbillchart",
+    "cloud-pricing",
+    "vps-comparison",
+    "finops",
+    "egress-calculator",
+    "aws",
+    "hetzner"
+  ],
+  "homepage": "https://cloudbillchart.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skillflare/skillflare-open-ecosystem.git",
+    "directory": "mcp-servers/packages/cloudbillchart-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/skillflare/skillflare-open-ecosystem/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test .test-dist/test/unit.test.js",
+    "test:live": "npm run build && tsc -p tsconfig.test.json && node --test .test-dist/test/live.smoke.test.js",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --transport=http --port=3001",
+    "clean": "rm -rf dist .test-dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  }
+}

@@ -1,0 +1,24 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        title: BestPriceChart Base URL
+        description: Optional custom BestPriceChart base URL (defaults to https://bestpricechart.com).
+        default: https://bestpricechart.com
+      cacheTtlSeconds:
+        type: number
+        title: Cache TTL (seconds)
+        description: In-memory snapshot cache TTL in seconds (default 300).
+        default: 300
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@bestpricechart/mcp-server"],
+      env: {
+        ...(config.baseUrl ? { BESTPRICECHART_BASE_URL: config.baseUrl } : {}),
+        ...(config.cacheTtlSeconds ? { BESTPRICECHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})
+      }
+    })

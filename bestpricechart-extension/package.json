@@ -1,0 +1,23 @@
+{
+  "name": "bestpricechart-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free MIT-licensed Manifest V3 Chrome/Edge extension for BestPriceChart — real USD fair-price bands and accessory-trap alerts on eBay and Amazon product pages.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "npm run typecheck && npm run build && tsc -p tsconfig.test.json && node --test .test-dist/test/parser.test.js .test-dist/test/evaluator.test.js .test-dist/test/build-zip.test.js",
+    "clean": "rm -rf dist release .test-dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^22.15.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.8.3"
+  }
+}

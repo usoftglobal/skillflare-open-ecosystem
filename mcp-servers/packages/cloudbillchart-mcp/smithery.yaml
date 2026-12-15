@@ -1,0 +1,24 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        title: CloudBillChart Base URL
+        description: Optional custom CloudBillChart base URL (defaults to https://cloudbillchart.com).
+        default: https://cloudbillchart.com
+      cacheTtlSeconds:
+        type: number
+        title: Cache TTL (seconds)
+        description: In-memory plans cache TTL in seconds (default 300).
+        default: 300
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@cloudbillchart/mcp-server"],
+      env: {
+        ...(config.baseUrl ? { CLOUDBILLCHART_BASE_URL: config.baseUrl } : {}),
+        ...(config.cacheTtlSeconds ? { CLOUDBILLCHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})
+      }
+    })

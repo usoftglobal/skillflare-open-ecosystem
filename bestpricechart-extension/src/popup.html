@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BestPriceChart Fair Price Checker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="popup-root">
+      <header class="popup-header">
+        <div class="popup-brand">
+          <img src="icons/icon48.png" alt="BestPriceChart logo" width="22" height="22" />
+          <div>
+            <h1>BestPriceChart</h1>
+            <p class="popup-subtitle">Verified USD Fair-Price Bands</p>
+          </div>
+        </div>
+        <span class="popup-badge">MIT</span>
+      </header>
+
+      <main id="popup-content" class="popup-main">
+        <div class="card muted">Loading current tab evaluation…</div>
+      </main>
+
+      <footer class="popup-footer">
+        <span id="index-status">Checking live index…</span>
+        <a
+          href="https://bestpricechart.com/?utm_source=chrome_ext&utm_medium=extension"
+          target="_blank"
+          rel="noopener noreferrer"
+          >bestpricechart.com</a
+        >
+      </footer>
+    </div>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

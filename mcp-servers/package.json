@@ -1,0 +1,25 @@
+{
+  "name": "skillflare-mcp-servers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open-source MIT Model Context Protocol (MCP) servers for live fair product pricing (BestPriceChart), cloud VPS/egress cost comparison (CloudBillChart), and UID-only game top-up rates (TopUpChart).",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces",
+    "test:live": "npm run test:live --workspaces",
+    "clean": "npm run clean --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
