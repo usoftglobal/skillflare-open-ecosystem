@@ -1,0 +1,24 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        title: AIPriceChart Base URL
+        description: Optional custom AIPriceChart base URL (defaults to https://aipricechart.com).
+        default: https://aipricechart.com
+      cacheTtlSeconds:
+        type: number
+        title: Cache TTL (seconds)
+        description: In-memory live catalog cache TTL in seconds (default 300).
+        default: 300
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "aipricechart-mcp"],
+      env: {
+        ...(config.baseUrl ? { AIPRICECHART_BASE_URL: config.baseUrl } : {}),
+        ...(config.cacheTtlSeconds ? { AIPRICECHART_CACHE_TTL_MS: String(config.cacheTtlSeconds * 1000) } : {})
+      }
+    })

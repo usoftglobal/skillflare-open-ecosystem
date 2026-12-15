@@ -2,15 +2,17 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-Three standalone, MIT-licensed Model Context Protocol (MCP) servers providing AI agents with real, verifiable pricing intelligence across consumer hardware, cloud infrastructure, and digital game top-ups.
+Four standalone, MIT-licensed Model Context Protocol (MCP) servers providing AI agents with real, verifiable pricing intelligence across AI models & coding plans, consumer hardware, cloud infrastructure, and digital game top-ups.
 
 ## Packages
 
-1. **[`bestpricechart-mcp`](./packages/bestpricechart-mcp)** (`bestpricechart-mcp`)
+1. **[`aipricechart-mcp`](./packages/aipricechart-mcp)** (`aipricechart-mcp`)
+   - Live LLM API token pricing (Direct API, AWS Bedrock, Vertex AI, Azure, OpenRouter +5.5% fee, Batch -50%), AI video/image/audio per-unit pricing, and flat-rate AI coding subscription break-even calculations from `https://aipricechart.com`.
+2. **[`bestpricechart-mcp`](./packages/bestpricechart-mcp)** (`bestpricechart-mcp`)
    - Live USD fair price bands (interquartile Q1–Q3 & median), accessory/parts-only listing trap checks, and sector price benchmarks from `https://bestpricechart.com`.
-2. **[`cloudbillchart-mcp`](./packages/cloudbillchart-mcp)** (`cloudbillchart-mcp`)
+3. **[`cloudbillchart-mcp`](./packages/cloudbillchart-mcp)** (`cloudbillchart-mcp`)
    - Live cloud server, VPS, bare-metal, and outbound bandwidth egress bill modeling across 18 providers & 16 regions from `https://cloudbillchart.com`.
-3. **[`topupchart-mcp`](./packages/topupchart-mcp)** (`topupchart-mcp`)
+4. **[`topupchart-mcp`](./packages/topupchart-mcp)** (`topupchart-mcp`)
    - Live post-fee game top-up and gift card rate comparisons across UID-only platforms and supported regions from `https://topupchart.com`.
 
 ## Architecture Principles

@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-Open-source MIT tools, Model Context Protocol (MCP) servers, and browser utilities built on top of our live public pricing datasets: **[BestPriceChart](https://bestpricechart.com)**, **[CloudBillChart](https://cloudbillchart.com)**, and **[TopUpChart](https://topupchart.com)**.
+Open-source MIT tools, Model Context Protocol (MCP) servers, and browser utilities built on top of our live public pricing datasets: **[AIPriceChart](https://aipricechart.com)**, **[BestPriceChart](https://bestpricechart.com)**, **[CloudBillChart](https://cloudbillchart.com)**, and **[TopUpChart](https://topupchart.com)**.
 
 Every tool consumes **100% live public data** (zero synthetic prices or fabricated estimates) and always cites canonical source URLs.
 
@@ -22,9 +22,10 @@ TypeScript MCP servers built with the official `@modelcontextprotocol/sdk`, supp
 
 | Package | Live Data Source | MCP Tools |
 | :--- | :--- | :--- |
+| [`aipricechart-mcp`](./mcp-servers/packages/aipricechart-mcp) | `aipricechart.com` live LLM/AIGC index, model pages & ECB FX rates (279+ LLMs, 49+ providers) | `compare_ai_model_pricing`, `compare_subscription_vs_api`, `list_ai_models_and_tools` |
 | [`bestpricechart-mcp`](./mcp-servers/packages/bestpricechart-mcp) | `bestpricechart.com/api/search-index` & `/api/market-offers` (798 markets) | `search_fair_price`, `check_listing_trap`, `get_category_price_band` |
 | [`cloudbillchart-mcp`](./mcp-servers/packages/cloudbillchart-mcp) | `cloudbillchart.com/api/plans` (595 SKUs, 18 providers, 16 regions) | `compare_cloud_vps`, `estimate_monthly_cloud_bill` |
-| [`topupchart-mcp`](./mcp-servers/packages/topupchart-mcp) | `topupchart.com` live catalog & FX rates (45 games, 9 platforms) | `compare_game_topup_rates`, `find_cheapest_topup_region` |
+| [`topupchart-mcp`](./mcp-servers/packages/topupchart-mcp) | `topupchart.com` live catalog & FX rates (45 games, 16 platforms) | `compare_game_topup_rates`, `find_cheapest_topup_region` |
 
 ### 2. BestPriceChart Chrome & Edge Extension (`bestpricechart-extension/`)
 
