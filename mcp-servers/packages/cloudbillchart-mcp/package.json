@@ -1,6 +1,6 @@
 {
   "name": "cloudbillchart-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official MIT-licensed MCP server for CloudBillChart \u2014 live cloud server, VPS, and outbound bandwidth egress pricing comparison across 18 providers and 16 regions.",
   "license": "MIT",
   "type": "module",
@@ -54,5 +54,6 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^3.25.76"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/cloudbillchart-mcp"
 }

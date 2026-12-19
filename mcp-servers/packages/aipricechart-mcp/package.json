@@ -1,7 +1,7 @@
 {
   "name": "aipricechart-mcp",
-  "version": "1.0.0",
-  "description": "Official MIT-licensed MCP server for AIPriceChart — live LLM API token pricing, AI video/image/audio model cost benchmarks, and flat-rate AI coding plan vs. API break-even comparisons.",
+  "version": "1.0.1",
+  "description": "Official MIT-licensed MCP server for AIPriceChart \u2014 live LLM API token pricing, AI video/image/audio model cost benchmarks, and flat-rate AI coding plan vs. API break-even comparisons.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
@@ -55,5 +55,6 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^3.25.76"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/aipricechart-mcp"
 }

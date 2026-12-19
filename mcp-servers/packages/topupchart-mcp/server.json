@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.usoftglobal/topupchart-mcp",
+  "title": "TopUpChart UID-Only Game Top-Up Pricing MCP",
+  "description": "Compare UID-only game top-up and gift card post-fee rates across verified digital storefronts.",
+  "version": "1.0.1",
+  "websiteUrl": "https://topupchart.com",
+  "repository": {
+    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem",
+    "source": "github",
+    "subfolder": "mcp-servers/packages/topupchart-mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "topupchart-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

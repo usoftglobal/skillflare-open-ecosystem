@@ -1,6 +1,6 @@
 {
   "name": "topupchart-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official MIT-licensed MCP server for TopUpChart \u2014 live UID-only game top-up and digital gift card post-fee rate comparison across platforms and supported regions.",
   "license": "MIT",
   "type": "module",
@@ -53,5 +53,6 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "zod": "^3.25.76"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/topupchart-mcp"
 }
