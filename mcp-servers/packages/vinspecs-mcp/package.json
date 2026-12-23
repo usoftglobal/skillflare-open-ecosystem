@@ -1,13 +1,13 @@
 {
   "name": "vinspecs-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official MIT-licensed MCP server for VinSpecsCheck — ISO 3779 VIN check-digit validation, free US NHTSA vPIC vehicle spec decoding, and official NHTSA safety recall lookups.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "vinspecs-mcp": "./dist/index.js"
+    "vinspecs-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -29,7 +29,7 @@
   "homepage": "https://vinspecscheck.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem.git",
+    "url": "git+https://github.com/usoftglobal/skillflare-open-ecosystem.git",
     "directory": "mcp-servers/packages/vinspecs-mcp"
   },
   "bugs": {

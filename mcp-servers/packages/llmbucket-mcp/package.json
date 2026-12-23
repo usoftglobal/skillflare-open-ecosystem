@@ -1,13 +1,13 @@
 {
   "name": "llmbucket-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official MIT-licensed MCP server for LLMBucket — live out-of-pocket LLM API token pricing, prompt-caching cost calculator, and AI coding subscription comparisons.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "llmbucket-mcp": "./dist/index.js"
+    "llmbucket-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -30,7 +30,7 @@
   "homepage": "https://llmbucket.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem.git",
+    "url": "git+https://github.com/usoftglobal/skillflare-open-ecosystem.git",
     "directory": "mcp-servers/packages/llmbucket-mcp"
   },
   "bugs": {

@@ -1,13 +1,13 @@
 {
   "name": "htstariff-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official MIT-licensed MCP server for HTSTariff — US import landed cost calculator, CBP FY2027 MPF & HMF fee math, Section 321 sunset rules, and EU 2026 small-parcel duty math.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "htstariff-mcp": "./dist/index.js"
+    "htstariff-mcp": "dist/index.js"
   },
   "files": [
     "dist",
@@ -32,7 +32,7 @@
   "homepage": "https://htstariff.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem.git",
+    "url": "git+https://github.com/usoftglobal/skillflare-open-ecosystem.git",
     "directory": "mcp-servers/packages/htstariff-mcp"
   },
   "bugs": {

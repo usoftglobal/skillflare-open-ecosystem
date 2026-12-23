@@ -3,7 +3,7 @@
   "name": "io.github.usoftglobal/llmbucket-mcp",
   "title": "LLMBucket LLM API & Token Pricing MCP",
   "description": "Search live LLM token pricing, calculate prompt-caching & batch API costs, and compare AI coding subscriptions via LLMBucket.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://llmbucket.com",
   "repository": {
     "url": "https://github.com/usoftglobal/skillflare-open-ecosystem",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "llmbucket-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }

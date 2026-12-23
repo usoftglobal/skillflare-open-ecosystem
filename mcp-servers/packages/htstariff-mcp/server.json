@@ -3,7 +3,7 @@
   "name": "io.github.usoftglobal/htstariff-mcp",
   "title": "HTSTariff US Landed Cost & CBP MPF/HMF MCP",
   "description": "Calculate US import landed cost, CBP FY2027 MPF & HMF fees, and EU July 2026 small-parcel duties.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://htstariff.com",
   "repository": {
     "url": "https://github.com/usoftglobal/skillflare-open-ecosystem",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "htstariff-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }
