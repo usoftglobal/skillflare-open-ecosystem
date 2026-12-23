@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      baseUrl:
+        type: string
+        description: Optional custom LLMBucket origin (defaults to https://llmbucket.com)
+        default: https://llmbucket.com
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'llmbucket-mcp'],
+      env: config.baseUrl ? { LLMBUCKET_BASE_URL: config.baseUrl } : {}
+    })

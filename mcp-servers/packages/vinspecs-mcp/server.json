@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.usoftglobal/vinspecs-mcp",
+  "title": "VinSpecsCheck US VIN Decoder & NHTSA Recalls MCP",
+  "description": "Validate 17-character ISO 3779 VIN check digits, decode official NHTSA vPIC specs, and check open US vehicle recalls.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vinspecscheck.com",
+  "repository": {
+    "url": "https://github.com/usoftglobal/skillflare-open-ecosystem",
+    "source": "github",
+    "subfolder": "mcp-servers/packages/vinspecs-mcp"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vinspecs-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
